@@ -1,5 +1,17 @@
 # ovos-PHAL-plugin-mk2-v6-fan-control
 
+> [!IMPORTANT]
+> This plugin is archived. Use [mycroft-sj201-dkms](https://github.com/OpenVoiceOS/mycroft-sj201-dkms) instead.
+
+The kernel drivers in `mycroft-sj201-dkms` control the fan of the Mark II dev kit (SJ201 rev 6) from the CPU temperature. No OVOS plugin or service is necessary for the fan.
+
+* [Install the drivers on a Mark II dev kit](https://github.com/OpenVoiceOS/mycroft-sj201-dkms/blob/dev/docs/install.md#sj201-rev-6-mark-ii-devkit)
+* [Fan temperatures and settings](https://github.com/OpenVoiceOS/mycroft-sj201-dkms/blob/dev/docs/rev6-board.md#fan)
+
+Before you install the drivers, uninstall this plugin. The rest of this page describes the archived plugin.
+
+## About the plugin
+
 This is an OVOS PHAL plugin. It controls the fan on the Mark2 dev kit hardware.
 
 **Compatible with**
